@@ -1,0 +1,26 @@
+.main {
+  max-width: 1140px;
+  margin: auto;
+  padding: 3rem 1.5rem;
+}
+.notice {
+  padding: 1rem;
+  color: var(--error);
+  background: var(--error-background);
+  border: 1px solid var(--error-border);
+  border-radius: 6px;
+}
+.status {
+  color: var(--accent);
+  min-height: 1.6em;
+}
+.footer {
+  color: var(--muted);
+  font-size: .875rem;
+  margin-top: 1.5rem;
+}
+@media (max-width: 760px) {
+  .main {
+    padding: 1.5rem 1rem;
+  }
+}

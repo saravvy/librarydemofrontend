@@ -1,3 +1,4 @@
+import ui from '../styles/UI.module.css'
 import { useState } from 'react'
 
 export default function BookForm({ onAdd, busy }) {
@@ -20,20 +21,20 @@ export default function BookForm({ onAdd, busy }) {
   }
 
   return (
-    <section className='panel' aria-labelledby='add-title'>
+    <section className={ui.panel} aria-labelledby='add-title'>
       <h2 id='add-title'>Tilføj en bog</h2>
       <p>Bibliotekar · Nye bøger får ét eksemplar.</p>
-      <form onSubmit={handleSubmit} noValidate>
-        <label htmlFor='title'>Titel</label>
-        <input id='title' value={title} onChange={(e) => setTitle(e.target.value)} required />
-        <label htmlFor='author'>Forfatter</label>
-        <input id='author' value={author} onChange={(e) => setAuthor(e.target.value)} required />
+      <form className={ui.form} onSubmit={handleSubmit} noValidate>
+        <label className={ui.label} htmlFor='title'>Titel</label>
+        <input className={ui.input} id='title' value={title} onChange={(e) => setTitle(e.target.value)} required />
+        <label className={ui.label} htmlFor='author'>Forfatter</label>
+        <input className={ui.input} id='author' value={author} onChange={(e) => setAuthor(e.target.value)} required />
         {error && (
-          <p role='alert' className='error'>
+          <p role='alert' className={ui.error}>
             {error}
           </p>
         )}
-        <button disabled={busy}>Gem bog</button>
+        <button className={ui.button} disabled={busy}>Gem bog</button>
       </form>
     </section>
   )

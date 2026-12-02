@@ -1,12 +1,14 @@
+import list from '../styles/BookList.module.css'
+import ui from '../styles/UI.module.css'
 import { formatDate } from '../api'
 
 export default function LoanList({ loans, books, onReturn, busy }) {
   return (
-    <section className='panel' aria-labelledby='loans-title'>
+    <section className={ui.panel} aria-labelledby='loans-title'>
       <h2 id='loans-title'>Mine lån</h2>
       <p>Lånetiden er 14 dage. Aflevering registreres af bibliotekaren.</p>
-      {loans.length === 0 && <p className='empty'>Du har ingen aktive lån.</p>}
-      <ul className='book-list'>
+      {loans.length === 0 && <p className={ui.empty}>Du har ingen aktive lån.</p>}
+      <ul className={list.list}>
         {loans.map((loan) => (
           <li key={loan.id}>
             <div>
@@ -15,7 +17,7 @@ export default function LoanList({ loans, books, onReturn, busy }) {
                 Afleveres <time dateTime={loan.dueDate}>{formatDate(loan.dueDate)}</time>
               </p>
             </div>
-            <button className='secondary' disabled={busy} onClick={() => onReturn(loan)}>
+            <button className={ui.secondary} disabled={busy} onClick={() => onReturn(loan)}>
               Registrér aflevering
             </button>
           </li>

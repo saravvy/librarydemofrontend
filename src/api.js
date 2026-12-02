@@ -1,4 +1,4 @@
-const BASE_URL = 'http://localhost:4000'
+const BASE_URL = 'http://localhost:7070/api/v1'
 
 export async function request(path, options = {}) {
   const response = await fetch(`${BASE_URL}${path}`, {
@@ -6,7 +6,9 @@ export async function request(path, options = {}) {
     headers: { 'Content-Type': 'application/json', ...options.headers },
   })
   if (!response.ok) {
-    throw new Error(`Serveren svarede med fejl ${response.status}. Prøv igen.`)
+    const error = new Error(`Serveren svarede med fejl ${response.status}. Prøv igen.`)
+    error.status = response.status
+    throw error
   }
   return response.json()
 }

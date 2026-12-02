@@ -1,0 +1,63 @@
+.panel {
+  background: var(--surface);
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  margin-bottom: 1.5rem;
+}
+.panel > p {
+  color: var(--muted);
+}
+.button {
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  padding: .55rem .9rem;
+  background: var(--accent);
+  color: var(--on-accent);
+  cursor: pointer;
+}
+.button:hover {
+  background: var(--accent-hover);
+}
+.button:disabled {
+  opacity: .55;
+  cursor: wait;
+}
+.secondary {
+  composes: button;
+  color: var(--accent);
+  background: var(--surface);
+}
+.secondary:hover {
+  background: var(--available);
+}
+.input {
+  width: 100%;
+  border: 1px solid var(--input-border);
+  border-radius: 6px;
+  padding: .65rem;
+  background: var(--surface);
+  color: var(--text);
+}
+.label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: .35rem;
+}
+.form {
+  display: grid;
+  gap: .4rem;
+}
+.form .input {
+  margin-bottom: .65rem;
+}
+.form .button {
+  margin-top: .4rem;
+  justify-self: start;
+}
+.error, .panel > .error {
+  color: var(--error);
+}
+.empty {
+  padding: 1rem 0;
+}

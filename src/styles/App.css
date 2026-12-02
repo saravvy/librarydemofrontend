@@ -128,3 +128,25 @@ footer {
     flex-direction: column;
   }
 }
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+nav a {
+  color: #cb00f9;
+  text-decoration: none;
+  padding: 0.4rem 0;
+}
+
+nav a.active {
+  font-weight: bold;
+  text-decoration: underline;
+  text-underline-offset: 0.3rem;
+}
+
+.login-panel {
+  max-width: 480px;
+}

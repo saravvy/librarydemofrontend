@@ -1,0 +1,8 @@
+.image {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  margin-bottom: 1.5rem;
+  border-radius: 8px;
+}

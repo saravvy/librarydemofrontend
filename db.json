@@ -19,16 +19,6 @@
       "title": "Deep Work",
       "author": "Calvin Newport",
       "id": "6UWv5uhmmWo"
-    },
-    {
-      "title": "De Små Synger",
-      "author": "Benny Andersen m.fl.",
-      "id": "KXswIdTcjTs"
-    },
-    {
-      "title": "asdf",
-      "author": "asdf",
-      "id": "1q1T3E1x_FY"
     }
   ],
   "members": [
@@ -87,44 +77,86 @@
     {
       "bookId": "1",
       "memberId": "1",
-      "dueDate": "2026-12-08",
+      "dueDate": "2026-12-09",
       "returned": true,
-      "id": "4CJddBwoCUE"
+      "id": "bqaCLBmv3Xk"
     },
     {
       "bookId": "1",
       "memberId": "1",
-      "dueDate": "2026-12-08",
+      "dueDate": "2026-12-09",
       "returned": true,
-      "id": "cv2FClobVOk"
-    },
-    {
-      "bookId": "3",
-      "memberId": "1",
-      "dueDate": "2026-12-08",
-      "returned": true,
-      "id": "NZuWju5gSes"
-    },
-    {
-      "bookId": "1",
-      "memberId": "1",
-      "dueDate": "2026-12-08",
-      "returned": true,
-      "id": "qUVZoKrMFEE"
+      "id": "retWhxpuHqg"
     },
     {
       "bookId": "2",
       "memberId": "1",
-      "dueDate": "2026-12-08",
+      "dueDate": "2026-12-09",
       "returned": true,
-      "id": "yEz0lC1wtrI"
+      "id": "q3DLGu2a_Gc"
+    },
+    {
+      "bookId": "6UWv5uhmmWo",
+      "memberId": "1",
+      "dueDate": "2026-12-09",
+      "returned": true,
+      "id": "UgDJZw1C4cU"
+    },
+    {
+      "bookId": "3",
+      "memberId": "1",
+      "dueDate": "2026-12-09",
+      "returned": true,
+      "id": "jOSViIex7_Q"
+    },
+    {
+      "bookId": "6UWv5uhmmWo",
+      "memberId": "1",
+      "dueDate": "2026-12-09",
+      "returned": true,
+      "id": "NxImpyEH3qM"
     },
     {
       "bookId": "1",
       "memberId": "1",
-      "dueDate": "2026-12-08",
-      "returned": false,
-      "id": "3Zx6ueWOukI"
+      "dueDate": "2026-12-09",
+      "returned": true,
+      "id": "tUwVR0IceLs"
+    },
+    {
+      "bookId": "2",
+      "memberId": "1",
+      "dueDate": "2026-12-09",
+      "returned": true,
+      "id": "lXpJdzHCfE0"
+    },
+    {
+      "bookId": "3",
+      "memberId": "1",
+      "dueDate": "2026-12-09",
+      "returned": true,
+      "id": "7ZtDRKTxdi0"
+    },
+    {
+      "bookId": "6UWv5uhmmWo",
+      "memberId": "1",
+      "dueDate": "2026-12-09",
+      "returned": true,
+      "id": "EZFskKlY8t0"
+    },
+    {
+      "bookId": "1",
+      "memberId": "1",
+      "dueDate": "2026-12-09",
+      "returned": true,
+      "id": "pYE-pnQmtd0"
+    },
+    {
+      "bookId": "2",
+      "memberId": "1",
+      "dueDate": "2026-12-09",
+      "returned": true,
+      "id": "euQuIJU5aFs"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
